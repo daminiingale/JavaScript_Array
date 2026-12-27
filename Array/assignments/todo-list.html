@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>1. To-Do List Manager</title>
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <main class="page-wrap">
+    <nav class="topbar"><a class="back-link" href="../index.html">← All assignments</a><span class="pill">JavaScript Array Assignment</span></nav>
+    <h1 class="page-heading">1. To-Do List Manager</h1>
+    <p class="subtitle">Add tasks to your list, remove individual tasks, or clear all tasks at once.</p>
+    <section class="panel">
+      <h2>Your tasks</h2>
+      <form id="taskForm" class="controls">
+        <input id="taskInput" type="text" placeholder="Enter a task" maxlength="120" aria-label="Task name">
+        <button type="submit">Add Task</button>
+        <button type="button" class="secondary" id="clearTasks">Clear All</button>
+      </form>
+      <p class="message" id="taskMessage" aria-live="polite"></p>
+      <ul class="list" id="taskList"></ul>
+      <div class="empty" id="taskEmpty">No tasks yet. Add your first task above.</div>
+    </section>
+  </main>
+  <script src="../js/todo.js"></script>
+</body>
+</html>

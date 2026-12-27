@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>4. Even and Odd Number Filter</title>
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <main class="page-wrap">
+    <nav class="topbar"><a class="back-link" href="../index.html">← All assignments</a><span class="pill">JavaScript Array Assignment</span></nav>
+    <h1 class="page-heading">4. Even and Odd Number Filter</h1>
+    <p class="subtitle">Add whole numbers to an array and display even and odd numbers in separate sections.</p>
+    <section class="panel">
+      <h2>Add numbers to the array</h2>
+      <form id="numberForm" class="controls">
+        <input id="numberInput" type="number" step="1" placeholder="Enter a whole number" aria-label="Whole number">
+        <button type="submit">Add Number</button>
+      </form>
+      <p class="message" id="numberMessage" aria-live="polite"></p>
+      <div class="controls">
+        <button type="button" class="success" id="showEven">Show Even</button>
+        <button type="button" class="warning" id="showOdd">Show Odd</button>
+        <button type="button" class="danger" id="clearNumbers">Clear</button>
+      </div>
+      <div class="array-box"><strong>Original Array</strong><div class="array-items" id="originalArray"><span class="note">No numbers added yet.</span></div></div>
+      <div class="columns">
+        <div class="result-box even"><h3>Even Numbers</h3><div class="result-content" id="evenNumbers"></div></div>
+        <div class="result-box odd"><h3>Odd Numbers</h3><div class="result-content" id="oddNumbers"></div></div>
+      </div>
+    </section>
+  </main>
+  <script src="../js/even-odd.js"></script>
+</body>
+</html>

@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>5. Sort Names Alphabetically</title>
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <main class="page-wrap">
+    <nav class="topbar"><a class="back-link" href="../index.html">← All assignments</a><span class="pill">JavaScript Array Assignment</span></nav>
+    <h1 class="page-heading">5. Sort Names Alphabetically</h1>
+    <p class="subtitle">Add names to an array, sort them alphabetically, and reset the list when needed.</p>
+    <section class="panel">
+      <h2>Manage names</h2>
+      <form id="nameForm" class="controls">
+        <input id="nameInput" type="text" placeholder="Enter a name" maxlength="60" aria-label="Name">
+        <button type="submit">Add Name</button>
+        <button type="button" id="sortNames">Sort</button>
+        <button type="button" class="secondary" id="resetNames">Reset</button>
+      </form>
+      <p class="message" id="nameMessage" aria-live="polite"></p>
+      <div class="array-box"><strong>Names</strong><div class="array-items" id="namesArray"></div></div>
+      <p class="note">Sorting is case-insensitive and displays names in A–Z order.</p>
+    </section>
+  </main>
+  <script src="../js/sort-names.js"></script>
+</body>
+</html>

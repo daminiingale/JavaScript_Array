@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>3. Search in an Array</title>
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <main class="page-wrap">
+    <nav class="topbar"><a class="back-link" href="../index.html">← All assignments</a><span class="pill">JavaScript Array Assignment</span></nav>
+    <h1 class="page-heading">3. Search in an Array</h1>
+    <p class="subtitle">Search for a value in a predefined array. A matching value is highlighted; otherwise, a message is shown.</p>
+    <section class="panel">
+      <h2>Search a predefined list</h2>
+      <form id="searchForm" class="controls">
+        <input id="searchInput" type="text" placeholder="Enter a name or value (e.g. Audi)" aria-label="Search value">
+        <button type="submit">Search</button>
+      </form>
+      <p class="message" id="searchMessage" aria-live="polite"></p>
+      <div class="array-box"><strong>Array elements</strong><div class="array-items" id="searchArray"></div></div>
+      <p class="note">The search ignores letter case, so “audi” and “Audi” both match.</p>
+    </section>
+  </main>
+  <script src="../js/search.js"></script>
+</body>
+</html>
